@@ -6,6 +6,7 @@ def play_with_lists() -> None:
 
     for arg in origina_list:
         new_list.append(arg + 2)
+    print(origina_list)
     print(new_list)
 
 

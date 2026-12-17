@@ -1,4 +1,4 @@
-#!/usr/bin/evn python
+#!/usr/bin/env python
 
 def check_float() -> None:
     number = float(input("Give me a number: "))

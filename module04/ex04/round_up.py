@@ -1,4 +1,4 @@
-#!/usr/bin/nev python
+#!/usr/bin/env python
 
 def ft_round_up() -> None:
     number = float(input("Give me a number: "))

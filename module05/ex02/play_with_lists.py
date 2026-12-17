@@ -8,6 +8,7 @@ def play_with_lists() -> None:
     for arg in original_list:
         if arg > 5:
             new_list.append(arg + 2)
+    print(original_list)
     print(new_list)
 
 
